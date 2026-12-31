@@ -142,6 +142,8 @@ background. `CACHE_VERSION` is `'<app-name>-vN'` — **bump N whenever any
 cached file changes**, or installed/offline clients keep serving stale
 content. `CORE_ASSETS` is an explicit file list (not a glob) that must
 mirror every `<script>`/`<link>` in `index.html`.
+All apps on one origin share CacheStorage, so `activate` only deletes caches
+starting with `CACHE_PREFIX` (`'<app-name>-'`).
 
 ## CHANGELOG.md
 
